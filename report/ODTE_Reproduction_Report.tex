@@ -143,6 +143,8 @@ The reproduction covers four model configurations and uses its own fold indices.
 The main conclusion applies to \textbf{default XGBoost on these 49 datasets}. The diagnostic checks changed individual factors and were selected using the benchmark results. To compare tuned models, a natural follow-up is to give ODTE and XGBoost similar search budgets inside each outer training fold, then evaluate the selected settings on the same held-out folds.
 
 \topic{Reproduction materials}
+The notebook, report sources, and benchmark outputs are available at \href{https://github.com/buxazich/ntamda}{github.com/buxazich/ntamda}.
+
 The notebook contains fold generation, the benchmark, and the published-score comparison. The supporting files include the saved fold indices, versions and source revisions, published parameters for \odtet{}, raw metrics for all 9,800 fits, and the per-dataset comparison. Run the notebook with Python 3.12 and the recorded dependencies, using the published datasets in their preserved row order. Appendix A lists the paired accuracies and their fold-level standard deviations.
 
 \begingroup\small
