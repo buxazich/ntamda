@@ -100,37 +100,7 @@ ODTE beat XGBoost on \textbf{31 of 49 datasets} in the reproduction, compared wi
 {\small\textbf{Figure 1.} ODTE minus XGBoost mean test accuracy by dataset, ordered by the published difference. Marks to the right of zero favor ODTE. A segment that crosses zero indicates a change of winner.}
 
 \clearpage
-\pagetitle{04 \textperiodcentered{} DIAGNOSTIC CHECKS}{Where XGBoost lost accuracy}
-
-The five largest ODTE wins (Libras, Post-Operative, Planning, Haberman, and Balance Scale) contributed about \textbf{0.94 pp} of the net \textbf{1.22 pp} advantage across all 49 datasets. I selected targeted checks after seeing the benchmark results. In each check I changed one factor in XGBoost, retained the same 50 folds and seeds, and verified the default scores against the saved benchmark. These tests are diagnostic comparisons on the selected datasets.
-
-\smallskip
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lp{.43\linewidth}rr@{}}
-\toprule
-\textbf{Dataset} & \textbf{Change in XGBoost} & \textbf{Default} & \textbf{Changed} \\
-\midrule
-Haberman & Maximum depth from 6 to 2 & 66.21\% & 70.29\% \\
-Post-Operative & Maximum depth from 6 to 2 & 58.78\% & 61.11\% \\
-Planning & L2 regularization from 1 to 10 & 62.11\% & 64.36\% \\
-Balloons & \texttt{min\_child\_weight} from 1 to 0.1 & 66.67\% & 81.50\% \\
-Balance Scale & Added the difference in left and right torque & 86.51\% & 100.00\% \\
-Libras & \texttt{min\_child\_weight} from 1 to 0.1 & 75.33\% & 76.50\% \\
-\bottomrule
-\end{tabular*}
-
-{\small\textbf{Table 2.} Mean test accuracy across the original 50 splits of each dataset. Rows illustrate individual changes and do not constitute a tuned entry in the main benchmark.}
-
-\topic{Small samples and overfitting}
-On Planning, Post-Operative, and Haberman, default XGBoost obtained 94--100\% training accuracy and 59--66\% test accuracy. On each, it scored below a classifier that always predicts the most frequent label in the training fold. Shallower trees helped on Haberman and Post-Operative. On the 16-observation Balloons dataset, lowering \texttt{min\_child\_weight} changed the mean number of trees without a split from 42.56 to zero per fit. The parameter constrains the sum of second-order weights in a child node \cite{xgb}.
-
-\topic{Feature interactions and categorical encoding}
-\href{https://archive.ics.uci.edu/dataset/12/balance+scale}{Balance Scale} is labeled by the comparison of weight times distance on either side. Supplying that difference directly makes the rule easy for a tree to express. The 100\% result demonstrates the effect of this domain-derived feature and uses knowledge of the dataset's labeling rule. I keep it separate from the benchmark comparison. On four datasets with categorical features, one-hot encoding of selected columns changed XGBoost accuracy by only $-0.33$ to $+0.03$ pp. The four checks were Balloons, Breast Cancer, Post-Operative, and Tic-Tac-Toe.
-
-\topic{Libras remains open}
-On \href{https://archive.ics.uci.edu/dataset/181/libras+movement}{Libras}, 90 numerical coordinates describe hand movement. ODTE scored 88.08\%, compared with 75.33\% for default XGBoost. The changes tested left a gap of at least 11.58 pp. The cause of that gap remains open.
-
-\clearpage
-\pagetitle{05 \textperiodcentered{} INTERPRETATION}{Conclusions and limitations}
+\pagetitle{04 \textperiodcentered{} INTERPRETATION}{Conclusions and limitations}
 
 \topic{What the reproduction supports}
 The accuracy advantage of ODTE over default XGBoost was close to the paper's result with independently generated splits. Of 196 model--dataset comparisons, 176 differed from the published means by at most one percentage point. Tuned ODTE had the highest average accuracy among the four models (86.08\%). Its 2.13 pp advantage over default ODTE quantifies the benefit of the published configuration changes on this benchmark.
@@ -140,7 +110,7 @@ ODTE also used fewer nodes per tree than Random Forest in this run (14.81 versus
 \topic{Limits of the comparison}
 The reproduction covers four model configurations and uses its own fold indices. Small datasets are sensitive to the partition, as Balloons illustrates. Across the two ODTE configurations, 944 of 4,900 model fits reported at least one SVM convergence warning. I retained those runs when aggregating results because the warning is part of the observed behavior under the chosen iteration limits. The benchmark comparison is descriptive and uses a subset of the paper's original competitors.
 
-The main conclusion applies to \textbf{default XGBoost on these 49 datasets}. The diagnostic checks changed individual factors and were selected using the benchmark results. To compare tuned models, a natural follow-up is to give ODTE and XGBoost similar search budgets inside each outer training fold, then evaluate the selected settings on the same held-out folds.
+The main conclusion applies to \textbf{default XGBoost on these 49 datasets}. To compare tuned models, a natural follow-up is to give ODTE and XGBoost similar search budgets inside each outer training fold, then evaluate the selected settings on the same held-out folds.
 
 \topic{Reproduction materials}
 The notebook, report sources, and benchmark outputs are available at \href{https://github.com/buxazich/ntamda}{github.com/buxazich/ntamda}.

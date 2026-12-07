@@ -6,7 +6,7 @@ This project reproduces four configurations from Montañana, Gámez, and Puerta 
 
 - [Notebook](NTAMDA_reproduction.ipynb) — data loading, folds, model execution, comparison with the paper, and optional XGBoost diagnostics.
 - [Python benchmark runner](run_odte_benchmark.py) — optional terminal entry point for the four-model benchmark.
-- [Report](report/ODTE_Reproduction_Report.pdf) and [LaTeX source](report/ODTE_Reproduction_Report.tex) — methods, results, diagnostics, and the per-dataset appendix. The source, table fragments, and figure are in `report/`.
+- [Report](report/ODTE_Reproduction_Report.pdf) and [LaTeX source](report/ODTE_Reproduction_Report.tex) — methods, results, and the per-dataset appendix. The source, table fragments, and figure are in `report/`.
 - [Presentation](ODTE.pptx), [speaking notes](ODTE_Speaking_Script_English_Updated.docx), and the [Beamer accuracy table](ODTE_Accuracy_Table.pdf).
 - [Fold indices](results/cv_splits.json), [published settings and values](odte_reference.json), [run settings](results/full/settings.json), [fold metrics](results/full/fold_metrics.csv), and [paper comparison](results/full/paper_comparison.csv).
 
