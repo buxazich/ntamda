@@ -13,7 +13,12 @@ __pycache__/
 /results/full/.run.lock
 /results/full/in_progress/
 /results/full/pid
+/results/full/by_dataset/
+/results/full/by_repeat/
 /results/reproduction_run/
 /results/pilot_rerun/
 /results/cli_rerun/
 /results/diagnostic_rerun/
+/main.pdf
+/run_odte_benchmark.py
+/report/ODTE_Report_LaTeX.zip

@@ -5,7 +5,7 @@ This project reproduces four configurations from Montañana, Gámez, and Puerta 
 ## Files
 
 - [Notebook](NTAMDA_reproduction.ipynb) — data loading, folds, model execution, comparison with the paper, and optional XGBoost diagnostics.
-- [Report](report/ODTE_Reproduction_Report.pdf) and [LaTeX source](report/ODTE_Report_LaTeX.zip) — methods, results, diagnostics, and the per-dataset appendix.
+- [Report](report/ODTE_Reproduction_Report.pdf) and [LaTeX source](report/ODTE_Reproduction_Report.tex) — methods, results, diagnostics, and the per-dataset appendix. The source, table fragments, and figure are in `report/`.
 - [Presentation](ODTE.pptx), [speaking notes](ODTE_Speaking_Script_English_Updated.docx), and the [Beamer accuracy table](ODTE_Accuracy_Table.pdf).
 - [Fold indices](results/cv_splits.json), [published settings and values](odte_reference.json), [run settings](results/full/settings.json), [fold metrics](results/full/fold_metrics.csv), and [paper comparison](results/full/paper_comparison.csv).
 
@@ -22,7 +22,7 @@ python prepare_data.py
 
 The data-preparation script downloads the [authors' Zenodo archive](https://zenodo.org/records/13119174), converts it to CSV, and verifies all 49 file hashes against the saved folds. If you have the archive already, use `python prepare_data.py --archive datasets.zip`.
 
-Open the notebook with this Python environment. The default switches display the saved benchmark. To train all models from scratch, enable `train_full_benchmark` in **Start or resume the full benchmark**. The notebook saves new outputs separately and resumes completed blocks when that cell runs again. XGBoost checks can be run separately using `rerun_diagnostics` after the setup cells. The optional CLI uses a separate output directory.
+Open the notebook with this Python environment. The default switches display the saved benchmark. To train all models from scratch, enable `train_full_benchmark` in **Start or resume the full benchmark**. The notebook saves new outputs separately and resumes completed blocks when that cell runs again. XGBoost checks can be run separately using `rerun_diagnostics` after the setup cells.
 
 ## Sources
 
