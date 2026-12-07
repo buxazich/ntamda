@@ -1,0 +1,21 @@
+dataset,model,repeat,fold,cv_seed,model_seed,test_rows,accuracy,fit_seconds,predict_seconds,n_trees,n_nodes,nodes_per_tree,n_warnings,warnings,phase
+cardiotocography-10clases,Random Forest,8,1,49,491,426,0.8896713615023474,0.383936750004068,0.0161743750795722,100,51326,513.26,0,,full
+cardiotocography-10clases,XGBoost,8,1,49,491,426,0.8873239436619719,0.3360185830388218,0.006379124941304326,1000,16544,16.544,0,,full
+cardiotocography-10clases,ODTE,8,1,49,491,426,0.8333333333333334,45.30984125006944,3.156233249930665,100,11472,114.72,19,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,ODTE-T,8,1,49,491,426,0.8380281690140845,56.02239549998194,4.903376291971654,100,12678,126.78,32,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,Random Forest,8,2,49,492,425,0.851764705882353,0.5412173748482019,0.022081124829128385,100,52754,527.54,0,,full
+cardiotocography-10clases,XGBoost,8,2,49,492,425,0.8752941176470588,0.4807680838275701,0.009029125096276402,1000,17028,17.028,0,,full
+cardiotocography-10clases,ODTE,8,2,49,492,425,0.8447058823529412,45.554006499936804,3.1071019168011844,100,10800,108.0,7,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,ODTE-T,8,2,49,492,425,0.8376470588235294,54.27358687506057,3.6361832909751683,100,12412,124.12,24,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,Random Forest,8,3,49,493,425,0.8752941176470588,0.388963625067845,0.01298420806415379,100,53258,532.58,0,,full
+cardiotocography-10clases,XGBoost,8,3,49,493,425,0.8752941176470588,0.3726228750310838,0.008491375017911196,1000,16960,16.96,0,,full
+cardiotocography-10clases,ODTE,8,3,49,493,425,0.8305882352941176,46.95502166589722,3.156039332970977,100,11040,110.4,15,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,ODTE-T,8,3,49,493,425,0.8329411764705882,56.422782083041966,4.155169291887432,100,12508,125.08,28,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,Random Forest,8,4,49,494,425,0.8635294117647059,0.43196841701865196,0.012752457987517118,100,52584,525.84,0,,full
+cardiotocography-10clases,XGBoost,8,4,49,494,425,0.8847058823529412,0.3643430001102388,0.005964542040601373,1000,16792,16.792,0,,full
+cardiotocography-10clases,ODTE,8,4,49,494,425,0.8282352941176471,47.18698616605252,3.245578625006601,100,11158,111.58,11,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,ODTE-T,8,4,49,494,425,0.8329411764705882,56.26495125005022,3.7253999589011073,100,12388,123.88,25,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,Random Forest,8,5,49,495,425,0.8752941176470588,0.3960117499809712,0.015999542083591223,100,52994,529.94,0,,full
+cardiotocography-10clases,XGBoost,8,5,49,495,425,0.8682352941176471,0.3686127921100706,0.006934749893844128,1000,16968,16.968,0,,full
+cardiotocography-10clases,ODTE,8,5,49,495,425,0.84,50.435550041962415,3.913373582996428,100,10774,107.74,8,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,ODTE-T,8,5,49,495,425,0.8470588235294118,58.68685237504542,4.14028266700916,100,12444,124.44,30,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full

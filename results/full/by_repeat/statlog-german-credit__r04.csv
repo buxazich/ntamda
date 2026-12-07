@@ -1,0 +1,21 @@
+dataset,model,repeat,fold,cv_seed,model_seed,test_rows,accuracy,fit_seconds,predict_seconds,n_trees,n_nodes,nodes_per_tree,n_warnings,warnings,phase
+statlog-german-credit,Random Forest,4,1,45,451,200,0.79,0.1872553329449147,0.009267874993383884,100,36840,368.4,0,,full
+statlog-german-credit,XGBoost,4,1,45,451,200,0.775,0.034988125087693334,0.0010045841336250305,100,4042,40.42,0,,full
+statlog-german-credit,ODTE,4,1,45,451,200,0.765,15.122616708045825,0.46495783305726945,100,1644,16.44,57,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-german-credit,ODTE-T,4,1,45,451,200,0.77,8.326401625061408,0.7363245410379022,100,444,4.44,0,,full
+statlog-german-credit,Random Forest,4,2,45,452,200,0.76,0.17664208286441863,0.010922875022515655,100,36516,365.16,0,,full
+statlog-german-credit,XGBoost,4,2,45,452,200,0.74,0.032472915947437286,0.0014291249681264162,100,4048,40.48,0,,full
+statlog-german-credit,ODTE,4,2,45,452,200,0.75,14.7933433749713,0.366822374984622,100,1700,17.0,57,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-german-credit,ODTE-T,4,2,45,452,200,0.77,8.225400292081758,0.7250988748855889,100,426,4.26,0,,full
+statlog-german-credit,Random Forest,4,3,45,453,200,0.72,0.17659820802509785,0.01070999982766807,100,36042,360.42,0,,full
+statlog-german-credit,XGBoost,4,3,45,453,200,0.745,0.03219429193995893,0.0013468328397721052,100,4000,40.0,0,,full
+statlog-german-credit,ODTE,4,3,45,453,200,0.725,15.03604220901616,0.3829351249150932,100,1702,17.02,57,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-german-credit,ODTE-T,4,3,45,453,200,0.76,8.262452583992854,0.7602349589578807,100,462,4.62,0,,full
+statlog-german-credit,Random Forest,4,4,45,454,200,0.74,0.1729639999102801,0.009330624947324395,100,37158,371.58,0,,full
+statlog-german-credit,XGBoost,4,4,45,454,200,0.75,0.03140341700054705,0.0013130421284586191,100,4266,42.66,0,,full
+statlog-german-credit,ODTE,4,4,45,454,200,0.775,16.63758304179646,0.4043634170666337,100,1758,17.58,59,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-german-credit,ODTE-T,4,4,45,454,200,0.8,9.103354000020772,0.775168500142172,100,462,4.62,0,,full
+statlog-german-credit,Random Forest,4,5,45,455,200,0.74,0.1884020830038935,0.010335375089198351,100,36832,368.32,0,,full
+statlog-german-credit,XGBoost,4,5,45,455,200,0.755,0.03659062506631017,0.0013158340007066727,100,4040,40.4,0,,full
+statlog-german-credit,ODTE,4,5,45,455,200,0.77,14.644536083098501,0.37132345885038376,100,1670,16.7,53,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-german-credit,ODTE-T,4,5,45,455,200,0.77,8.08057270781137,0.7187152078840882,100,402,4.02,0,,full

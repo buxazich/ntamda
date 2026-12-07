@@ -1,0 +1,12 @@
+numpy==2.4.2
+pandas==3.0.1
+scipy==1.17.1
+scikit-learn==1.8.0
+xgboost==3.2.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+MUFS==1.0.0
+FImdlp==1.0.1
+ipykernel==7.2.0
+STree @ git+https://github.com/Doctorado-ML/STree.git@5d56c8a5c824f7b821e83ff30ee379e447904986
+Odte @ git+https://github.com/Doctorado-ML/Odte.git@561a1c2344f7ee5636980995b300bed0470f1734

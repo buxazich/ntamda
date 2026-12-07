@@ -1,0 +1,26 @@
+{
+  "packages": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.2.0",
+    "Odte": "1.0.1",
+    "STree": "1.4.2",
+    "threadpoolctl": "3.6.0",
+    "joblib": "1.5.3"
+  },
+  "python": "3.12.13",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "cv_splits_sha256": "f0a0c36c8b76b11202f82c8aa0442da9076569395ab777b619d6d3db6b0810ea",
+  "reference_sha256": "4742534156b45d6668c6d9da53524315b797d105fdba7562b68c5fd77d494081",
+  "source_commits": {
+    "Odte": "561a1c2344f7ee5636980995b300bed0470f1734",
+    "STree": "5d56c8a5c824f7b821e83ff30ee379e447904986",
+    "Odte wiki": "d32e1ea4d9194bdce142a2ee6482d33c54800132"
+  },
+  "results_origin": "full run only",
+  "n_estimators": 100,
+  "workers_per_model": 1,
+  "model_seed_rule": "10 * CV seed + fold number (1-based)"
+}

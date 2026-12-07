@@ -1,0 +1,21 @@
+dataset,model,repeat,fold,cv_seed,model_seed,test_rows,accuracy,fit_seconds,predict_seconds,n_trees,n_nodes,nodes_per_tree,n_warnings,warnings,phase
+statlog-australian-credit,Random Forest,8,1,49,491,138,0.6086956521739131,0.18436666601337492,0.010022625094279647,100,26174,261.74,0,,full
+statlog-australian-credit,XGBoost,8,1,49,491,138,0.572463768115942,0.05848333309404552,0.0011029171291738749,100,3490,34.9,0,,full
+statlog-australian-credit,ODTE,8,1,49,491,138,0.6811594202898551,4.479299542028457,0.10530212498269975,100,618,6.18,13,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-australian-credit,ODTE-T,8,1,49,491,138,0.6811594202898551,4.805961416102946,0.12696462497115135,100,618,6.18,13,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-australian-credit,Random Forest,8,2,49,492,138,0.6666666666666666,0.17987987492233515,0.008955041179433465,100,26918,269.18,0,,full
+statlog-australian-credit,XGBoost,8,2,49,492,138,0.6159420289855072,0.049879832891747355,0.0010577919892966747,100,3630,36.3,0,,full
+statlog-australian-credit,ODTE,8,2,49,492,138,0.6811594202898551,4.1084738748613745,0.090798124903813,100,548,5.48,11,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-australian-credit,ODTE-T,8,2,49,492,138,0.6811594202898551,4.361765458015725,0.11334991594776511,100,548,5.48,11,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-australian-credit,Random Forest,8,3,49,493,138,0.6376811594202898,0.21259020897559822,0.009552374947816133,100,26778,267.78,0,,full
+statlog-australian-credit,XGBoost,8,3,49,493,138,0.6086956521739131,0.05283825006335974,0.001381708076223731,100,3724,37.24,0,,full
+statlog-australian-credit,ODTE,8,3,49,493,138,0.6811594202898551,4.301528084091842,0.07568266615271568,100,386,3.86,11,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-australian-credit,ODTE-T,8,3,49,493,138,0.6811594202898551,3.9105374170467257,0.06725054210983217,100,386,3.86,11,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-australian-credit,Random Forest,8,4,49,494,138,0.6666666666666666,0.16939304186962545,0.008388707879930735,100,26710,267.1,0,,full
+statlog-australian-credit,XGBoost,8,4,49,494,138,0.6231884057971014,0.04242412489838898,0.0011105418670922518,100,3568,35.68,0,,full
+statlog-australian-credit,ODTE,8,4,49,494,138,0.6739130434782609,3.5354473327752203,0.10799633315764368,100,466,4.66,8,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-australian-credit,ODTE-T,8,4,49,494,138,0.6739130434782609,3.5036863749846816,0.09274020907469094,100,466,4.66,8,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-australian-credit,Random Forest,8,5,49,495,138,0.6739130434782609,0.1730235000140965,0.00795870809815824,100,26774,267.74,0,,full
+statlog-australian-credit,XGBoost,8,5,49,495,138,0.6086956521739131,0.04502904205583036,0.0008809999562799931,100,3796,37.96,0,,full
+statlog-australian-credit,ODTE,8,5,49,495,138,0.6739130434782609,3.709155207965523,0.08143508317880332,100,484,4.84,10,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+statlog-australian-credit,ODTE-T,8,5,49,495,138,0.6739130434782609,3.8305602080654353,0.08254508394747972,100,484,4.84,10,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full

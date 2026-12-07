@@ -1,0 +1,21 @@
+dataset,model,repeat,fold,cv_seed,model_seed,test_rows,accuracy,fit_seconds,predict_seconds,n_trees,n_nodes,nodes_per_tree,n_warnings,warnings,phase
+oocytes_merluccius_nucleus_4d,Random Forest,7,1,48,481,205,0.7804878048780488,0.5596632089000195,0.01029554195702076,100,19726,197.26,0,,full
+oocytes_merluccius_nucleus_4d,XGBoost,7,1,48,481,205,0.8292682926829268,0.2644517910666764,0.0012239159550517797,100,2976,29.76,0,,full
+oocytes_merluccius_nucleus_4d,ODTE,7,1,48,481,205,0.8048780487804879,16.87907954212278,0.3508019170258194,100,766,7.66,70,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_merluccius_nucleus_4d,ODTE-T,7,1,48,481,205,0.8097560975609757,26.761908249929547,0.3837691249791533,100,932,9.32,94,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_merluccius_nucleus_4d,Random Forest,7,2,48,482,205,0.8390243902439024,0.3695868749637157,0.008757499977946281,100,20388,203.88,0,,full
+oocytes_merluccius_nucleus_4d,XGBoost,7,2,48,482,205,0.8536585365853658,0.2673682910390198,0.0009776251390576363,100,3130,31.3,0,,full
+oocytes_merluccius_nucleus_4d,ODTE,7,2,48,482,205,0.8390243902439024,18.317758042132482,0.41362166684120893,100,842,8.42,80,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_merluccius_nucleus_4d,ODTE-T,7,2,48,482,205,0.8585365853658536,29.037046540994197,0.4176465841010213,100,1034,10.34,99,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_merluccius_nucleus_4d,Random Forest,7,3,48,483,204,0.7990196078431373,0.3759982909541577,0.00778612494468689,100,20032,200.32,0,,full
+oocytes_merluccius_nucleus_4d,XGBoost,7,3,48,483,204,0.8137254901960784,0.3145576249808073,0.0014546250458806753,100,2926,29.26,0,,full
+oocytes_merluccius_nucleus_4d,ODTE,7,3,48,483,204,0.7745098039215687,18.142991083906963,0.37098145904019475,100,886,8.86,80,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_merluccius_nucleus_4d,ODTE-T,7,3,48,483,204,0.8333333333333334,27.819139333209023,0.40176941687241197,100,1036,10.36,96,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_merluccius_nucleus_4d,Random Forest,7,4,48,484,204,0.7990196078431373,0.36840137490071356,0.00799645809456706,100,19780,197.8,0,,full
+oocytes_merluccius_nucleus_4d,XGBoost,7,4,48,484,204,0.7794117647058824,0.25561066693626344,0.0009995000436902046,100,3012,30.12,0,,full
+oocytes_merluccius_nucleus_4d,ODTE,7,4,48,484,204,0.7941176470588235,17.906640874920413,0.3787249999586493,100,812,8.12,86,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_merluccius_nucleus_4d,ODTE-T,7,4,48,484,204,0.8235294117647058,26.686345957918093,0.3572951250243932,100,920,9.2,93,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_merluccius_nucleus_4d,Random Forest,7,5,48,485,204,0.8382352941176471,0.3729482078924775,0.009480416076257825,100,20326,203.26,0,,full
+oocytes_merluccius_nucleus_4d,XGBoost,7,5,48,485,204,0.8333333333333334,0.2589405421167612,0.0017147501930594444,100,2952,29.52,0,,full
+oocytes_merluccius_nucleus_4d,ODTE,7,5,48,485,204,0.8137254901960784,20.324788541998714,0.39016937487758696,100,834,8.34,89,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_merluccius_nucleus_4d,ODTE-T,7,5,48,485,204,0.8431372549019608,29.05672266613692,0.3860499579459429,100,988,9.88,97,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full

@@ -1,0 +1,21 @@
+dataset,model,repeat,fold,cv_seed,model_seed,test_rows,accuracy,fit_seconds,predict_seconds,n_trees,n_nodes,nodes_per_tree,n_warnings,warnings,phase
+oocytes_trisopterus_nucleus_2f,Random Forest,5,1,46,461,183,0.8415300546448088,0.36046179197728634,0.009960916824638844,100,18274,182.74,0,,full
+oocytes_trisopterus_nucleus_2f,XGBoost,5,1,46,461,183,0.8524590163934426,0.17824887484312057,0.0013640827964991331,100,2920,29.2,0,,full
+oocytes_trisopterus_nucleus_2f,ODTE,5,1,46,461,183,0.8360655737704918,14.978754417039454,0.28491837508045137,100,1004,10.04,73,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_trisopterus_nucleus_2f,ODTE-T,5,1,46,461,183,0.8852459016393442,6.325249999994412,0.5889586249832064,100,1048,10.48,0,,full
+oocytes_trisopterus_nucleus_2f,Random Forest,5,2,46,462,183,0.8142076502732241,0.32942025014199317,0.009180709021165967,100,18232,182.32,0,,full
+oocytes_trisopterus_nucleus_2f,XGBoost,5,2,46,462,183,0.8142076502732241,0.15958858281373978,0.0008600829169154167,100,2828,28.28,0,,full
+oocytes_trisopterus_nucleus_2f,ODTE,5,2,46,462,183,0.7923497267759563,15.155934707960114,0.2741667500231415,100,946,9.46,73,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_trisopterus_nucleus_2f,ODTE-T,5,2,46,462,183,0.8469945355191257,6.451037042075768,0.5798266669735312,100,988,9.88,0,,full
+oocytes_trisopterus_nucleus_2f,Random Forest,5,3,46,463,182,0.7967032967032966,0.31945412512868643,0.00848662480711937,100,17862,178.62,0,,full
+oocytes_trisopterus_nucleus_2f,XGBoost,5,3,46,463,182,0.8076923076923077,0.19027875014580786,0.0012336249928921461,100,2784,27.84,0,,full
+oocytes_trisopterus_nucleus_2f,ODTE,5,3,46,463,182,0.7912087912087912,14.389956624945626,0.27595299994572997,100,1010,10.1,67,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_trisopterus_nucleus_2f,ODTE-T,5,3,46,463,182,0.8791208791208791,5.800396667094901,0.5874139158986509,100,994,9.94,0,,full
+oocytes_trisopterus_nucleus_2f,Random Forest,5,4,46,464,182,0.7857142857142857,0.32352933287620544,0.008148208959028125,100,18116,181.16,0,,full
+oocytes_trisopterus_nucleus_2f,XGBoost,5,4,46,464,182,0.8351648351648352,0.15885424986481667,0.0011193330865353346,100,2808,28.08,0,,full
+oocytes_trisopterus_nucleus_2f,ODTE,5,4,46,464,182,0.8021978021978022,14.441221333108842,0.2961017079651356,100,1030,10.3,52,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_trisopterus_nucleus_2f,ODTE-T,5,4,46,464,182,0.8351648351648352,6.012354333186522,0.5577096671331674,100,958,9.58,0,,full
+oocytes_trisopterus_nucleus_2f,Random Forest,5,5,46,465,182,0.8296703296703297,0.32298812502995133,0.008865166921168566,100,18012,180.12,0,,full
+oocytes_trisopterus_nucleus_2f,XGBoost,5,5,46,465,182,0.8186813186813187,0.15763649996370077,0.0008651250973343849,100,2822,28.22,0,,full
+oocytes_trisopterus_nucleus_2f,ODTE,5,5,46,465,182,0.8241758241758241,15.264565666904673,0.2842449580784887,100,1006,10.06,65,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+oocytes_trisopterus_nucleus_2f,ODTE-T,5,5,46,465,182,0.8736263736263736,6.089244833914563,0.5850309999659657,100,1002,10.02,0,,full

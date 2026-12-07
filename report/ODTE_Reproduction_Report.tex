@@ -1,0 +1,199 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm]{geometry}
+\usepackage{amsmath,booktabs,graphicx,xcolor}
+\usepackage[colorlinks=true,linkcolor=ODTETeal,urlcolor=ODTETeal,citecolor=ODTETeal]{hyperref}
+
+\definecolor{ODTENavy}{HTML}{18324A}
+\definecolor{ODTETeal}{HTML}{0D6B63}
+\definecolor{ODTESlate}{HTML}{4A5C6C}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\urlstyle{same}
+\hypersetup{pdftitle={Reproducing ODTE on 49 Datasets},pdfsubject={ODTE benchmark reproduction}}
+
+\newcommand{\pagetitle}[2]{%
+  \if\relax\detokenize{#1}\relax\else
+    {\sffamily\small\bfseries\color{ODTETeal}#1\par}\vspace{2pt}%
+  \fi
+  {\sffamily\LARGE\bfseries\color{ODTENavy}#2\par}\vspace{5pt}%
+  {\color{ODTEGray}\hrule}\vspace{8pt}}
+\definecolor{ODTEGray}{HTML}{C8D2DA}
+\newcommand{\topic}[1]{\par\medskip{\sffamily\large\bfseries\color{ODTENavy}#1}\par\nopagebreak}
+\newcommand{\odtet}{ODTE\textsuperscript{T}}
+\makeatletter
+\let\tableinput\@@input
+\makeatother
+
+\begin{document}
+
+\pagetitle{}{Reproducing ODTE on 49 Datasets}
+{\large\color{ODTESlate}A comparison with Random Forest and XGBoost}\par\medskip
+
+\textbf{Paper.} Ricardo Montañana, José A. Gámez, and José M. Puerta (2025), \emph{ODTE---An ensemble of multi-class SVM-based oblique decision trees}, \emph{Expert Systems with Applications}, 273, 126833 \cite{odte}.
+
+\topic{The problem and the idea}
+A conventional Random Forest splits on one feature at a time. This gives simple decision rules, but a boundary that depends on several features may take several such splits to express. The paper proposes ODTE, an ensemble of \emph{oblique} decision trees. A node can use a combination of features, for example $w^\top x+b>0$, as its decision rule.
+
+ODTE trains its base classifiers, called STrees, on bootstrap samples. At an internal node, STree fits candidate SVM decision rules. With the default one-vs-one configuration, the candidates are based on pairs of classes. STree scores each candidate on the original multiclass labels at that node by the information gain of the resulting binary partition. It retains the candidate with the largest gain. At prediction time, the trees vote for the final class.
+
+\[
+\underbrace{H(Y)}_{\text{parent impurity}}
+-\underbrace{\left[\frac{n_L}{n}H(Y_L)+\frac{n_R}{n}H(Y_R)\right]}_{\text{weighted child impurities}}
+= \text{information gain}.
+\]
+
+\topic{What the authors found}
+The authors evaluated the method on 49 tabular datasets using ten repetitions of five-fold cross-validation. They reported both results with default settings and a separate comparison with tuned settings. In the default comparison, ODTE beat XGBoost on \textbf{32 of 49 datasets}. Its mean accuracy advantage was \textbf{1.35 percentage points}. The paper also reported that ODTE trees tended to have fewer nodes than competing trees \cite{odte}.
+
+\topic{Reproduction question}
+I test whether ODTE's accuracy advantage over default XGBoost persists on independently generated splits of the same benchmark. I also compare the reproduced scores of Random Forest, ODTE, and \odtet{} with the published scores. I use the paper's Table~3 for the default models and Table~4 for \odtet{}. \odtet{} denotes the same ODTE algorithm with the authors' dataset-specific settings.
+
+\clearpage
+\pagetitle{02 \textperiodcentered{} EXPERIMENTAL SETUP}{Data, models, and evaluation}
+
+\topic{Data and splits}
+I used the 49 published benchmark datasets and kept the released feature values. I verified the local CSV values, labels, and row order against the authors' archive \cite{data}. The datasets range from 16 to 2,310 observations. I used 10 repetitions of shuffled stratified five-fold cross-validation, with one seed per repetition (42--51). I saved the train and test indices and used the same splits for all four models. The authors report using ten seeds but do not publish their values or the resulting fold indices.
+
+Four datasets have a class with fewer than five observations. Some test folds omit that class. I verified that every training fold contains every class and that every observation appears in the test set exactly once per repetition.
+
+\topic{Model settings}
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lp{.72\linewidth}@{}}
+\toprule
+\textbf{Model} & \textbf{Configuration} \\
+\midrule
+Random Forest & 100 trees using scikit-learn's \texttt{RandomForestClassifier}, with library defaults apart from the shared seed and worker settings \cite{rfcode}. \\
+XGBoost & 100 boosting rounds using \texttt{XGBClassifier}, with library defaults apart from the shared seed and worker settings. Multiclass XGBoost can build several trees per round \cite{xgb}. \\
+ODTE & 100 trees using the authors' ODTE and STree code \cite{odtecode}. The default base learner uses a linear SVM with $C=1$, one-vs-one class comparisons, and a 100,000-iteration limit. Each tree uses a bootstrap sample the size of the training fold and has access to all features. \\
+\odtet{} & 100 STrees and the authors' published settings for each dataset, including kernel, $C$, and feature or sample settings where specified \cite{settings}. \\
+\bottomrule
+\end{tabular*}
+
+\textbf{Implementation details.} I used the released ODTE/STree code. ODTE keeps repeated bootstrap rows and also weights each copy by its draw count. STree sets the logarithm base for entropy to the number of classes present in each subset. Two children can therefore use different bases \cite{odtecode}.
+
+\topic{Measurement and execution}
+I ran \textbf{9,800 model fits} across 2,450 shared splits. I used one worker within each model and up to four independent blocks concurrently. Each block contains the five folds of one repetition. The notebook checkpoints completed blocks and records accuracy, timing, tree and node counts, and training warnings. The model seed is ten times the CV seed plus the fold number, counted from one.
+
+For each dataset and model I compute the mean and sample standard deviation of test accuracy across its 50 folds. The benchmark averages weight all 49 datasets equally. Paired comparisons use the same test split, and I count dataset wins using the difference between the two 50-fold means.
+
+\textbf{Environment.} Python 3.12.13, scikit-learn 1.8.0, XGBoost 3.2.0, ODTE 1.0.1, and STree 1.4.2 on Apple silicon. The ODTE and STree revisions postdate the paper. The paper does not pin the original revisions or library versions. The saved settings record the versions and commits for this run.
+
+\clearpage
+\pagetitle{03 \textperiodcentered{} REPRODUCTION RESULTS}{The ODTE advantage persists}
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textbf{Model} & \textbf{Published accuracy} & \textbf{Reproduced accuracy} & \textbf{Difference (pp)} \\
+\midrule
+\tableinput aggregate_accuracy_rows.tex
+\bottomrule
+\end{tabular*}
+
+{\small\textbf{Table 1.} Accuracy averaged equally across all 49 datasets. Differences are calculated before rounding, in percentage points. Published values from Tables~3 and~4.}
+
+ODTE beat XGBoost on \textbf{31 of 49 datasets} in the reproduction, compared with \textbf{32 of 49} in the paper. The mean advantage was \textbf{1.22 pp} locally and \textbf{1.35 pp} in the paper. The winner agreed on \textbf{46 of 49 datasets}.
+
+\begin{center}
+  \includegraphics[width=\linewidth]{odte_xgboost_gap.pdf}
+\end{center}
+{\small\textbf{Figure 1.} ODTE minus XGBoost mean test accuracy by dataset, ordered by the published difference. Marks to the right of zero favor ODTE. A segment that crosses zero indicates a change of winner.}
+
+\clearpage
+\pagetitle{04 \textperiodcentered{} DIAGNOSTIC CHECKS}{Where XGBoost lost accuracy}
+
+The five largest ODTE wins (Libras, Post-Operative, Planning, Haberman, and Balance Scale) contributed about \textbf{0.94 pp} of the net \textbf{1.22 pp} advantage across all 49 datasets. I selected targeted checks after seeing the benchmark results. In each check I changed one factor in XGBoost, retained the same 50 folds and seeds, and verified the default scores against the saved benchmark. These tests are diagnostic comparisons on the selected datasets.
+
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lp{.43\linewidth}rr@{}}
+\toprule
+\textbf{Dataset} & \textbf{Change in XGBoost} & \textbf{Default} & \textbf{Changed} \\
+\midrule
+Haberman & Maximum depth from 6 to 2 & 66.21\% & 70.29\% \\
+Post-Operative & Maximum depth from 6 to 2 & 58.78\% & 61.11\% \\
+Planning & L2 regularization from 1 to 10 & 62.11\% & 64.36\% \\
+Balloons & \texttt{min\_child\_weight} from 1 to 0.1 & 66.67\% & 81.50\% \\
+Balance Scale & Added the difference in left and right torque & 86.51\% & 100.00\% \\
+Libras & \texttt{min\_child\_weight} from 1 to 0.1 & 75.33\% & 76.50\% \\
+\bottomrule
+\end{tabular*}
+
+{\small\textbf{Table 2.} Mean test accuracy across the original 50 splits of each dataset. Rows illustrate individual changes and do not constitute a tuned entry in the main benchmark.}
+
+\topic{Small samples and overfitting}
+On Planning, Post-Operative, and Haberman, default XGBoost obtained 94--100\% training accuracy and 59--66\% test accuracy. On each, it scored below a classifier that always predicts the most frequent label in the training fold. Shallower trees helped on Haberman and Post-Operative. On the 16-observation Balloons dataset, lowering \texttt{min\_child\_weight} changed the mean number of trees without a split from 42.56 to zero per fit. The parameter constrains the sum of second-order weights in a child node \cite{xgb}.
+
+\topic{Feature interactions and categorical encoding}
+\href{https://archive.ics.uci.edu/dataset/12/balance+scale}{Balance Scale} is labeled by the comparison of weight times distance on either side. Supplying that difference directly makes the rule easy for a tree to express. The 100\% result demonstrates the effect of this domain-derived feature and uses knowledge of the dataset's labeling rule. I keep it separate from the benchmark comparison. On four datasets with categorical features, one-hot encoding of selected columns changed XGBoost accuracy by only $-0.33$ to $+0.03$ pp. The four checks were Balloons, Breast Cancer, Post-Operative, and Tic-Tac-Toe.
+
+\topic{Libras remains open}
+On \href{https://archive.ics.uci.edu/dataset/181/libras+movement}{Libras}, 90 numerical coordinates describe hand movement. ODTE scored 88.08\%, compared with 75.33\% for default XGBoost. The changes tested left a gap of at least 11.58 pp. The cause of that gap remains open.
+
+\clearpage
+\pagetitle{05 \textperiodcentered{} INTERPRETATION}{Conclusions and limitations}
+
+\topic{What the reproduction supports}
+The accuracy advantage of ODTE over default XGBoost was close to the paper's result with independently generated splits. Of 196 model--dataset comparisons, 176 differed from the published means by at most one percentage point. Tuned ODTE had the highest average accuracy among the four models (86.08\%). Its 2.13 pp advantage over default ODTE quantifies the benefit of the published configuration changes on this benchmark.
+
+ODTE also used fewer nodes per tree than Random Forest in this run (14.81 versus 109.98, averaged across datasets). Its mean training time was higher (4.56 s per fold versus 0.18 s). An SVM split uses a different calculation from a single-feature threshold, so node count measures structural compactness. Timing reflects this implementation and the measured computing environment.
+
+\topic{Limits of the comparison}
+The reproduction covers four model configurations and uses its own fold indices. Small datasets are sensitive to the partition, as Balloons illustrates. Across the two ODTE configurations, 944 of 4,900 model fits reported at least one SVM convergence warning. I retained those runs when aggregating results because the warning is part of the observed behavior under the chosen iteration limits. The benchmark comparison is descriptive and uses a subset of the paper's original competitors.
+
+The main conclusion applies to \textbf{default XGBoost on these 49 datasets}. The diagnostic checks changed individual factors and were selected using the benchmark results. To compare tuned models, a natural follow-up is to give ODTE and XGBoost similar search budgets inside each outer training fold, then evaluate the selected settings on the same held-out folds.
+
+\topic{Reproduction materials}
+The notebook contains fold generation, the benchmark, and the published-score comparison. The supporting files include the saved fold indices, versions and source revisions, published parameters for \odtet{}, raw metrics for all 9,800 fits, and the per-dataset comparison. Run the notebook with Python 3.12 and the recorded dependencies, using the published datasets in their preserved row order. Appendix A lists the paired accuracies and their fold-level standard deviations.
+
+\begingroup\small
+\renewcommand{\refname}{\sffamily\color{ODTENavy}References}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{odte} Montañana, R., Gámez, J. A., and Puerta, J. M. (2025). ODTE---An ensemble of multi-class SVM-based oblique decision trees. \emph{Expert Systems With Applications}, 273, 126833. \href{https://doi.org/10.1016/j.eswa.2025.126833}{doi:10.1016/j.eswa.2025.126833}.
+\bibitem{data} Montañana Gómez, R. and University of California, Irvine. \href{https://zenodo.org/records/13119174}{Datasets used in the STree and ODTE papers}. Zenodo.
+\bibitem{rfcode} scikit-learn developers. \href{https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/ensemble/_forest.py}{\texttt{RandomForestClassifier} source, release 1.8.0}.
+\bibitem{xgb} XGBoost developers. \href{https://github.com/dmlc/xgboost/blob/v3.2.0/python-package/xgboost/sklearn.py}{\texttt{XGBClassifier} source, release 3.2.0} and \href{https://xgboost.readthedocs.io/en/release_3.2.0/parameter.html}{parameter documentation}.
+\bibitem{odtecode} Doctorado-ML. \href{https://github.com/Doctorado-ML/Odte}{ODTE 1.0.1} (\texttt{561a1c2}) and \href{https://github.com/Doctorado-ML/STree}{STree 1.4.2} (\texttt{5d56c8a}). Author repositories.
+\bibitem{settings} Doctorado-ML. \href{https://github.com/Doctorado-ML/Odte/wiki/Optimized-hyperparameters-for-ODTE}{Optimized hyperparameters for ODTE}. ODTE project wiki.
+\end{thebibliography}
+\endgroup
+
+\clearpage
+\pagetitle{APPENDIX A \textperiodcentered{} 1 OF 2}{Accuracy by dataset \textendash{} baselines}
+{\small Mean test accuracy in percent, with standard deviation in parentheses. P = published, R = reproduced. Both summaries use 50 folds per dataset.}\par
+
+\begingroup
+\fontsize{8}{11}\selectfont
+\renewcommand{\arraystretch}{1.06}
+\newcommand{\odteAccuracyRow}[9]{#1 & #2 & #3 & #4 & #5 \\}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l*{4}{r}@{}}
+\toprule
+Dataset & \multicolumn{2}{c}{Random Forest} & \multicolumn{2}{c}{XGBoost} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+ & P & R & P & R \\
+\midrule
+\tableinput accuracy_table_rows.tex
+\bottomrule
+\end{tabular*}
+\endgroup
+
+\clearpage
+\pagetitle{APPENDIX A \textperiodcentered{} 2 OF 2}{Accuracy by dataset \textendash{} ODTE}
+{\small Mean test accuracy in percent, with standard deviation in parentheses. P = published, R = reproduced. Both summaries use 50 folds per dataset.}\par
+
+\begingroup
+\fontsize{8}{11}\selectfont
+\renewcommand{\arraystretch}{1.06}
+\newcommand{\odteAccuracyRow}[9]{#1 & #6 & #7 & #8 & #9 \\}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l*{4}{r}@{}}
+\toprule
+Dataset & \multicolumn{2}{c}{ODTE} & \multicolumn{2}{c}{ODTE-T} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+ & P & R & P & R \\
+\midrule
+\tableinput accuracy_table_rows.tex
+\bottomrule
+\end{tabular*}
+\endgroup
+
+\end{document}

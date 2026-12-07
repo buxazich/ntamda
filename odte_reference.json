@@ -1,0 +1,1567 @@
+{
+  "paper_doi": "10.1016/j.eswa.2025.126833",
+  "paper_sha256": "9d17922cafe5c3dbe32d307d5794b969fcce19e2942854e4f28cd661e7405dc2",
+  "published_accuracy": {
+    "balance-scale": {
+      "ODTE": {
+        "mean": 0.9238,
+        "std": 0.022,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.975,
+        "std": 0.013,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8376,
+        "std": 0.02,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8632,
+        "std": 0.026,
+        "table": 3
+      }
+    },
+    "balloons": {
+      "ODTE": {
+        "mean": 0.645,
+        "std": 0.304,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.725,
+        "std": 0.286,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.6233,
+        "std": 0.285,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.63,
+        "std": 0.305,
+        "table": 3
+      }
+    },
+    "breast-cancer": {
+      "ODTE": {
+        "mean": 0.7391,
+        "std": 0.026,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.7517,
+        "std": 0.033,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.7279,
+        "std": 0.046,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.6689,
+        "std": 0.054,
+        "table": 3
+      }
+    },
+    "breast-cancer-wisc": {
+      "ODTE": {
+        "mean": 0.9671,
+        "std": 0.012,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9707,
+        "std": 0.011,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.968,
+        "std": 0.012,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9575,
+        "std": 0.014,
+        "table": 3
+      }
+    },
+    "breast-cancer-wisc-diag": {
+      "ODTE": {
+        "mean": 0.9717,
+        "std": 0.015,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9761,
+        "std": 0.012,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9597,
+        "std": 0.018,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9645,
+        "std": 0.019,
+        "table": 3
+      }
+    },
+    "breast-cancer-wisc-prog": {
+      "ODTE": {
+        "mean": 0.7947,
+        "std": 0.049,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8031,
+        "std": 0.042,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.7936,
+        "std": 0.03,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.7929,
+        "std": 0.045,
+        "table": 3
+      }
+    },
+    "cardiotocography-10clases": {
+      "ODTE": {
+        "mean": 0.8378,
+        "std": 0.017,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8405,
+        "std": 0.017,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8714,
+        "std": 0.018,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8841,
+        "std": 0.015,
+        "table": 3
+      }
+    },
+    "cardiotocography-3clases": {
+      "ODTE": {
+        "mean": 0.9149,
+        "std": 0.013,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9264,
+        "std": 0.012,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9428,
+        "std": 0.011,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9518,
+        "std": 0.008,
+        "table": 3
+      }
+    },
+    "conn-bench-sonar-mines-rocks": {
+      "ODTE": {
+        "mean": 0.7779,
+        "std": 0.06,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8587,
+        "std": 0.048,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8117,
+        "std": 0.053,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8413,
+        "std": 0.055,
+        "table": 3
+      }
+    },
+    "cylinder-bands": {
+      "ODTE": {
+        "mean": 0.7441,
+        "std": 0.043,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.7842,
+        "std": 0.041,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.7941,
+        "std": 0.039,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.7992,
+        "std": 0.031,
+        "table": 3
+      }
+    },
+    "dermatology": {
+      "ODTE": {
+        "mean": 0.9702,
+        "std": 0.016,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9806,
+        "std": 0.014,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9751,
+        "std": 0.014,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9659,
+        "std": 0.019,
+        "table": 3
+      }
+    },
+    "echocardiogram": {
+      "ODTE": {
+        "mean": 0.8306,
+        "std": 0.052,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.855,
+        "std": 0.05,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8208,
+        "std": 0.062,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8033,
+        "std": 0.074,
+        "table": 3
+      }
+    },
+    "fertility": {
+      "ODTE": {
+        "mean": 0.8644,
+        "std": 0.035,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8806,
+        "std": 0.021,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.871,
+        "std": 0.038,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.843,
+        "std": 0.052,
+        "table": 3
+      }
+    },
+    "haberman-survival": {
+      "ODTE": {
+        "mean": 0.7301,
+        "std": 0.016,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.735,
+        "std": 0.022,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.6968,
+        "std": 0.049,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.6599,
+        "std": 0.048,
+        "table": 3
+      }
+    },
+    "heart-hungarian": {
+      "ODTE": {
+        "mean": 0.8157,
+        "std": 0.045,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8232,
+        "std": 0.039,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.813,
+        "std": 0.039,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.7939,
+        "std": 0.048,
+        "table": 3
+      }
+    },
+    "hepatitis": {
+      "ODTE": {
+        "mean": 0.8171,
+        "std": 0.065,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8425,
+        "std": 0.052,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8311,
+        "std": 0.054,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.7858,
+        "std": 0.058,
+        "table": 3
+      }
+    },
+    "ilpd-indian-liver": {
+      "ODTE": {
+        "mean": 0.7136,
+        "std": 0.008,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.7316,
+        "std": 0.017,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.7032,
+        "std": 0.038,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.6938,
+        "std": 0.039,
+        "table": 3
+      }
+    },
+    "ionosphere": {
+      "ODTE": {
+        "mean": 0.9054,
+        "std": 0.03,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9498,
+        "std": 0.023,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9325,
+        "std": 0.024,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9231,
+        "std": 0.028,
+        "table": 3
+      }
+    },
+    "iris": {
+      "ODTE": {
+        "mean": 0.9593,
+        "std": 0.041,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9653,
+        "std": 0.036,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9473,
+        "std": 0.04,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9413,
+        "std": 0.037,
+        "table": 3
+      }
+    },
+    "led-display": {
+      "ODTE": {
+        "mean": 0.7146,
+        "std": 0.027,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.7275,
+        "std": 0.03,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.7114,
+        "std": 0.026,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.715,
+        "std": 0.026,
+        "table": 3
+      }
+    },
+    "libras": {
+      "ODTE": {
+        "mean": 0.8729,
+        "std": 0.041,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8727,
+        "std": 0.044,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8206,
+        "std": 0.039,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.7547,
+        "std": 0.055,
+        "table": 3
+      }
+    },
+    "low-res-spect": {
+      "ODTE": {
+        "mean": 0.9111,
+        "std": 0.023,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9115,
+        "std": 0.021,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8952,
+        "std": 0.025,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8891,
+        "std": 0.022,
+        "table": 3
+      }
+    },
+    "lymphography": {
+      "ODTE": {
+        "mean": 0.8334,
+        "std": 0.066,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8636,
+        "std": 0.058,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8451,
+        "std": 0.053,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8462,
+        "std": 0.058,
+        "table": 3
+      }
+    },
+    "mammographic": {
+      "ODTE": {
+        "mean": 0.8311,
+        "std": 0.026,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8353,
+        "std": 0.028,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.7997,
+        "std": 0.03,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.7983,
+        "std": 0.027,
+        "table": 3
+      }
+    },
+    "molec-biol-promoter": {
+      "ODTE": {
+        "mean": 0.7864,
+        "std": 0.081,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9014,
+        "std": 0.067,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8872,
+        "std": 0.067,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8605,
+        "std": 0.073,
+        "table": 3
+      }
+    },
+    "musk-1": {
+      "ODTE": {
+        "mean": 0.8611,
+        "std": 0.039,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9332,
+        "std": 0.031,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8939,
+        "std": 0.032,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8897,
+        "std": 0.031,
+        "table": 3
+      }
+    },
+    "oocytes_merluccius_nucleus_4d": {
+      "ODTE": {
+        "mean": 0.8079,
+        "std": 0.022,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8411,
+        "std": 0.026,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8047,
+        "std": 0.021,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8115,
+        "std": 0.025,
+        "table": 3
+      }
+    },
+    "oocytes_merluccius_states_2f": {
+      "ODTE": {
+        "mean": 0.9242,
+        "std": 0.013,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9326,
+        "std": 0.015,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9242,
+        "std": 0.018,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9281,
+        "std": 0.018,
+        "table": 3
+      }
+    },
+    "oocytes_trisopterus_nucleus_2f": {
+      "ODTE": {
+        "mean": 0.8087,
+        "std": 0.024,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8557,
+        "std": 0.021,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8102,
+        "std": 0.023,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8248,
+        "std": 0.028,
+        "table": 3
+      }
+    },
+    "oocytes_trisopterus_states_5b": {
+      "ODTE": {
+        "mean": 0.9274,
+        "std": 0.017,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9309,
+        "std": 0.019,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9145,
+        "std": 0.02,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9282,
+        "std": 0.017,
+        "table": 3
+      }
+    },
+    "parkinsons": {
+      "ODTE": {
+        "mean": 0.9031,
+        "std": 0.05,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9344,
+        "std": 0.032,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9047,
+        "std": 0.051,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9138,
+        "std": 0.043,
+        "table": 3
+      }
+    },
+    "pima": {
+      "ODTE": {
+        "mean": 0.7725,
+        "std": 0.025,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.7727,
+        "std": 0.024,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.7626,
+        "std": 0.023,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.7332,
+        "std": 0.03,
+        "table": 3
+      }
+    },
+    "pittsburg-bridges-MATERIAL": {
+      "ODTE": {
+        "mean": 0.8372,
+        "std": 0.05,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8732,
+        "std": 0.052,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8373,
+        "std": 0.052,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.832,
+        "std": 0.058,
+        "table": 3
+      }
+    },
+    "pittsburg-bridges-REL-L": {
+      "ODTE": {
+        "mean": 0.6851,
+        "std": 0.081,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.7061,
+        "std": 0.09,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.6945,
+        "std": 0.091,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.6592,
+        "std": 0.101,
+        "table": 3
+      }
+    },
+    "pittsburg-bridges-SPAN": {
+      "ODTE": {
+        "mean": 0.6854,
+        "std": 0.089,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.6942,
+        "std": 0.083,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.642,
+        "std": 0.08,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.6673,
+        "std": 0.091,
+        "table": 3
+      }
+    },
+    "pittsburg-bridges-T-OR-D": {
+      "ODTE": {
+        "mean": 0.8638,
+        "std": 0.051,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8686,
+        "std": 0.042,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8501,
+        "std": 0.045,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8502,
+        "std": 0.05,
+        "table": 3
+      }
+    },
+    "planning": {
+      "ODTE": {
+        "mean": 0.7144,
+        "std": 0.01,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.7309,
+        "std": 0.018,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.6848,
+        "std": 0.043,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.6169,
+        "std": 0.07,
+        "table": 3
+      }
+    },
+    "post-operative": {
+      "ODTE": {
+        "mean": 0.7036,
+        "std": 0.054,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.7121,
+        "std": 0.028,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.6278,
+        "std": 0.094,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.5689,
+        "std": 0.085,
+        "table": 3
+      }
+    },
+    "seeds": {
+      "ODTE": {
+        "mean": 0.9357,
+        "std": 0.028,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9605,
+        "std": 0.025,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9252,
+        "std": 0.034,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9348,
+        "std": 0.038,
+        "table": 3
+      }
+    },
+    "statlog-australian-credit": {
+      "ODTE": {
+        "mean": 0.6783,
+        "std": 0.003,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.6783,
+        "std": 0.003,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.6702,
+        "std": 0.024,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.6336,
+        "std": 0.032,
+        "table": 3
+      }
+    },
+    "statlog-german-credit": {
+      "ODTE": {
+        "mean": 0.7605,
+        "std": 0.018,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.7682,
+        "std": 0.02,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.7642,
+        "std": 0.021,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.7602,
+        "std": 0.023,
+        "table": 3
+      }
+    },
+    "statlog-heart": {
+      "ODTE": {
+        "mean": 0.8389,
+        "std": 0.043,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8481,
+        "std": 0.041,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8348,
+        "std": 0.05,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8085,
+        "std": 0.047,
+        "table": 3
+      }
+    },
+    "statlog-image": {
+      "ODTE": {
+        "mean": 0.9639,
+        "std": 0.008,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9711,
+        "std": 0.007,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9784,
+        "std": 0.008,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9819,
+        "std": 0.007,
+        "table": 3
+      }
+    },
+    "statlog-vehicle": {
+      "ODTE": {
+        "mean": 0.8129,
+        "std": 0.03,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8133,
+        "std": 0.026,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.7513,
+        "std": 0.026,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.7689,
+        "std": 0.027,
+        "table": 3
+      }
+    },
+    "synthetic-control": {
+      "ODTE": {
+        "mean": 0.9865,
+        "std": 0.009,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.991,
+        "std": 0.008,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9868,
+        "std": 0.009,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9753,
+        "std": 0.012,
+        "table": 3
+      }
+    },
+    "tic-tac-toe": {
+      "ODTE": {
+        "mean": 0.9833,
+        "std": 0.009,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9939,
+        "std": 0.008,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.989,
+        "std": 0.009,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9888,
+        "std": 0.008,
+        "table": 3
+      }
+    },
+    "vertebral-column-2clases": {
+      "ODTE": {
+        "mean": 0.8565,
+        "std": 0.039,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.8635,
+        "std": 0.04,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.8297,
+        "std": 0.036,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.8271,
+        "std": 0.036,
+        "table": 3
+      }
+    },
+    "wine": {
+      "ODTE": {
+        "mean": 0.9747,
+        "std": 0.021,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9844,
+        "std": 0.019,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9797,
+        "std": 0.024,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9635,
+        "std": 0.031,
+        "table": 3
+      }
+    },
+    "zoo": {
+      "ODTE": {
+        "mean": 0.9579,
+        "std": 0.048,
+        "table": 3
+      },
+      "ODTE-T": {
+        "mean": 0.9707,
+        "std": 0.041,
+        "table": 4
+      },
+      "Random Forest": {
+        "mean": 0.9607,
+        "std": 0.04,
+        "table": 3
+      },
+      "XGBoost": {
+        "mean": 0.9585,
+        "std": 0.035,
+        "table": 3
+      }
+    }
+  },
+  "settings_source": "https://github.com/Doctorado-ML/Odte/wiki/Optimized-hyperparameters-for-ODTE",
+  "tuned_settings": {
+    "balance-scale": {
+      "be_hyperparams": {
+        "C": 10000.0,
+        "gamma": 0.1,
+        "kernel": "rbf",
+        "max_iter": 10000,
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "balloons": {
+      "be_hyperparams": {
+        "C": 5,
+        "gamma": 0.14,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "breast-cancer": {
+      "be_hyperparams": {
+        "kernel": "rbf",
+        "max_features": "sqrt",
+        "splitter": "trandom"
+      },
+      "max_samples": 0.75,
+      "n_estimators": 100,
+      "n_jobs": 10
+    },
+    "breast-cancer-wisc": {
+      "be_hyperparams": {
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "max_features": "auto",
+      "max_samples": 0.66,
+      "n_estimators": 100,
+      "n_jobs": 1
+    },
+    "breast-cancer-wisc-diag": {
+      "be_hyperparams": {
+        "C": 0.0275,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "breast-cancer-wisc-prog": {
+      "be_hyperparams": {
+        "C": 57,
+        "gamma": 0.001,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "cardiotocography-10clases": {
+      "be_hyperparams": {
+        "max_features": 0.75,
+        "splitter": "trandom"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "cardiotocography-3clases": {
+      "be_hyperparams": {
+        "C": 8.25,
+        "gamma": 0.1,
+        "kernel": "poly",
+        "multiclass_strategy": "ovo"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "conn-bench-sonar-mines-rocks": {
+      "be_hyperparams": {
+        "C": 2.8,
+        "gamma": "auto",
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "cylinder-bands": {
+      "be_hyperparams": {
+        "C": 5,
+        "gamma": "auto",
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "dermatology": {
+      "be_hyperparams": {
+        "kernel": "linear",
+        "max_features": "sqrt",
+        "splitter": "random"
+      },
+      "max_samples": 0.75,
+      "n_estimators": 100,
+      "n_jobs": 10
+    },
+    "echocardiogram": {
+      "be_hyperparams": {
+        "C": 5,
+        "gamma": 0.001,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "fertility": {
+      "be_hyperparams": {
+        "C": 0.05,
+        "kernel": "liblinear",
+        "max_features": 0.75,
+        "max_iter": 10000,
+        "multiclass_strategy": "ovr",
+        "splitter": "trandom"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "haberman-survival": {
+      "be_hyperparams": {
+        "C": 0.001,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "heart-hungarian": {
+      "be_hyperparams": {
+        "C": 0.05,
+        "kernel": "liblinear",
+        "max_features": 0.5,
+        "max_iter": 10000,
+        "multiclass_strategy": "ovr",
+        "splitter": "trandom"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "hepatitis": {
+      "be_hyperparams": {
+        "C": 7,
+        "gamma": 0.1,
+        "kernel": "rbf",
+        "max_features": 0.5,
+        "max_iter": 10000,
+        "multiclass_strategy": "ovr",
+        "splitter": "trandom"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "ilpd-indian-liver": {
+      "be_hyperparams": {
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "ionosphere": {
+      "be_hyperparams": {
+        "C": 2,
+        "gamma": 0.1,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "iris": {
+      "be_hyperparams": {},
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "led-display": {
+      "be_hyperparams": {
+        "C": 0.001,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "libras": {
+      "be_hyperparams": {
+        "C": 1.0,
+        "kernel": "linear",
+        "multiclass_strategy": "ovo"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "low-res-spect": {
+      "be_hyperparams": {
+        "C": 1.0,
+        "kernel": "linear",
+        "multiclass_strategy": "ovo"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "lymphography": {
+      "be_hyperparams": {
+        "C": 0.001,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "mammographic": {
+      "be_hyperparams": {
+        "kernel": "rbf",
+        "max_features": 0.5,
+        "multiclass_strategy": "ovr",
+        "splitter": "trandom"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "molec-biol-promoter": {
+      "be_hyperparams": {
+        "kernel": "rbf",
+        "max_features": "sqrt",
+        "splitter": "random"
+      },
+      "max_features": "sqrt",
+      "n_estimators": 100,
+      "n_jobs": 10
+    },
+    "musk-1": {
+      "be_hyperparams": {
+        "C": 7,
+        "gamma": "auto",
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "oocytes_merluccius_nucleus_4d": {
+      "be_hyperparams": {
+        "C": 8.25,
+        "gamma": 0.1,
+        "kernel": "poly",
+        "multiclass_strategy": "ovo"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "oocytes_merluccius_states_2f": {
+      "be_hyperparams": {
+        "C": 10000.0,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "oocytes_trisopterus_nucleus_2f": {
+      "be_hyperparams": {
+        "C": 57,
+        "gamma": "auto",
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "oocytes_trisopterus_states_5b": {
+      "be_hyperparams": {
+        "C": 7,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "parkinsons": {
+      "be_hyperparams": {
+        "C": 2.8,
+        "gamma": 0.14,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "pima": {
+      "be_hyperparams": {
+        "C": 0.95,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "pittsburg-bridges-MATERIAL": {
+      "be_hyperparams": {
+        "C": 2.8,
+        "gamma": 0.14,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "pittsburg-bridges-REL-L": {
+      "be_hyperparams": {
+        "kernel": "rbf",
+        "max_features": "sqrt",
+        "splitter": "trandom"
+      },
+      "max_samples": 0.75,
+      "n_estimators": 100,
+      "n_jobs": 10
+    },
+    "pittsburg-bridges-SPAN": {
+      "be_hyperparams": {
+        "C": 0.05,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "pittsburg-bridges-T-OR-D": {
+      "be_hyperparams": {
+        "C": 0.08,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "planning": {
+      "be_hyperparams": {
+        "C": 1.0,
+        "gamma": 10.0,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "post-operative": {
+      "be_hyperparams": {
+        "C": 55,
+        "degree": 5,
+        "gamma": 0.1,
+        "kernel": "poly",
+        "max_features": 0.5,
+        "max_iter": 10000,
+        "multiclass_strategy": "ovr",
+        "splitter": "trandom"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "seeds": {
+      "be_hyperparams": {
+        "C": 7,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "statlog-australian-credit": {
+      "be_hyperparams": {
+        "C": 1.0,
+        "kernel": "linear",
+        "multiclass_strategy": "ovo"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "statlog-german-credit": {
+      "be_hyperparams": {
+        "C": 7,
+        "gamma": 0.001,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "statlog-heart": {
+      "be_hyperparams": {
+        "C": 2,
+        "gamma": 0.001,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "statlog-image": {
+      "be_hyperparams": {
+        "C": 7,
+        "kernel": "liblinear",
+        "max_features": 0.5,
+        "max_iter": 10000,
+        "multiclass_strategy": "ovr",
+        "splitter": "trandom"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "statlog-vehicle": {
+      "be_hyperparams": {
+        "C": 7,
+        "kernel": "liblinear",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "synthetic-control": {
+      "be_hyperparams": {
+        "max_features": 0.5,
+        "splitter": "trandom"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "tic-tac-toe": {
+      "be_hyperparams": {
+        "C": 10000.0,
+        "gamma": 0.001,
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "vertebral-column-2clases": {
+      "be_hyperparams": {
+        "kernel": "liblinear",
+        "max_features": 0.75,
+        "multiclass_strategy": "ovr",
+        "splitter": "trandom"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "wine": {
+      "be_hyperparams": {
+        "C": 1.0,
+        "gamma": "auto",
+        "kernel": "rbf",
+        "multiclass_strategy": "ovr"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    },
+    "zoo": {
+      "be_hyperparams": {
+        "C": 8.25,
+        "gamma": 0.1,
+        "kernel": "poly",
+        "multiclass_strategy": "ovo"
+      },
+      "n_estimators": 100,
+      "n_jobs": -1
+    }
+  },
+  "wiki_commit": "d32e1ea4d9194bdce142a2ee6482d33c54800132"
+}

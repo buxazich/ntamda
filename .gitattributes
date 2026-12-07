@@ -1,0 +1,7 @@
+* text=auto
+results/cv_splits.json -text
+odte_reference.json -text
+*.pdf binary
+*.pptx binary
+*.docx binary
+*.zip binary

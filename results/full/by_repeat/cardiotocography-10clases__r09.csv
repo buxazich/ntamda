@@ -1,0 +1,21 @@
+dataset,model,repeat,fold,cv_seed,model_seed,test_rows,accuracy,fit_seconds,predict_seconds,n_trees,n_nodes,nodes_per_tree,n_warnings,warnings,phase
+cardiotocography-10clases,Random Forest,9,1,50,501,426,0.8661971830985915,0.42989945807494223,0.013493666891008615,100,53982,539.82,0,,full
+cardiotocography-10clases,XGBoost,9,1,50,501,426,0.9014084507042254,0.41069954191334546,0.00782129098661244,1000,17160,17.16,0,,full
+cardiotocography-10clases,ODTE,9,1,50,501,426,0.8380281690140845,49.10216579097323,3.3147946659009904,100,11048,110.48,17,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,ODTE-T,9,1,50,501,426,0.8497652582159625,60.23756625014357,3.8636945839971304,100,12220,122.2,36,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,Random Forest,9,2,50,502,425,0.8776470588235294,0.3948016669601202,0.01392291602678597,100,52154,521.54,0,,full
+cardiotocography-10clases,XGBoost,9,2,50,502,425,0.88,0.34956779214553535,0.006674125092104077,1000,16634,16.634,0,,full
+cardiotocography-10clases,ODTE,9,2,50,502,425,0.8494117647058823,49.02382216695696,3.4585592919029295,100,11252,112.52,9,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,ODTE-T,9,2,50,502,425,0.8376470588235294,57.45609145821072,3.81105429190211,100,12530,125.3,24,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,Random Forest,9,3,50,503,425,0.8611764705882353,0.3978702500462532,0.014556959038600326,100,51422,514.22,0,,full
+cardiotocography-10clases,XGBoost,9,3,50,503,425,0.8823529411764706,0.3411409999243915,0.006348000140860677,1000,16684,16.684,0,,full
+cardiotocography-10clases,ODTE,9,3,50,503,425,0.84,46.28824875014834,3.227169542107731,100,11028,110.28,0,,full
+cardiotocography-10clases,ODTE-T,9,3,50,503,425,0.8305882352941176,56.29492179094814,3.9391556659247726,100,11972,119.72,30,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,Random Forest,9,4,50,504,425,0.8752941176470588,0.4105441658757627,0.01341729098930955,100,53736,537.36,0,,full
+cardiotocography-10clases,XGBoost,9,4,50,504,425,0.8823529411764706,0.38469116715714335,0.008374333148822188,1000,16874,16.874,0,,full
+cardiotocography-10clases,ODTE,9,4,50,504,425,0.84,49.41260029212572,3.5295272078365088,100,11082,110.82,7,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,ODTE-T,9,4,50,504,425,0.8541176470588235,59.32072174991481,3.8130361249204725,100,12552,125.52,36,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,Random Forest,9,5,50,505,425,0.8658823529411764,0.4279772499576211,0.012510084081441164,100,51722,517.22,0,,full
+cardiotocography-10clases,XGBoost,9,5,50,505,425,0.8847058823529412,0.4472584999166429,0.005677167093381286,1000,16790,16.79,0,,full
+cardiotocography-10clases,ODTE,9,5,50,505,425,0.8352941176470589,51.210122915916145,3.970932041062042,100,10910,109.1,12,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
+cardiotocography-10clases,ODTE-T,9,5,50,505,425,0.8423529411764706,59.788492624880746,3.96830500010401,100,12530,125.3,37,ConvergenceWarning: Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler.,full
